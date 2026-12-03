@@ -1,0 +1,21 @@
+MACE INDICATOR - Minecraft 26.3 (Fabric, solo client)
+
+USO
+- Tieni la Mace in mano principale: compare una linea 3D tra te e il player piu' vicino.
+  ROSSA = fuori portata (> 3 blocchi), VERDE = a portata.
+- Tasto K = attiva/disattiva la mod (messaggio sopra la hotbar).
+  Cambi tasto in Opzioni > Controlli > Mace Indicator.
+- Impostazioni: cartella config del profilo, file maceindicator.properties
+  (enabled, attackRange, searchRadius, lineWidth). Valgono dal riavvio successivo.
+
+COME OTTENERE IL .JAR
+1. Nel repository GitHub: Add file -> Upload files.
+2. Seleziona TUTTO il contenuto di questa cartella (src, gradle, gradlew, gradlew.bat,
+   build.gradle, gradle.properties, settings.gradle...) e trascinalo nella pagina.
+   Sovrascrive i file della versione precedente. Commit changes.
+   (Il workflow in .github c'e' gia' se l'avevi creato: non serve ricaricarlo.)
+3. Tab Actions: aspetta la spunta verde, poi in fondo scarica l'artifact MaceIndicator-jar.
+4. Lunar: profilo Fabric 26.3, cartella mods: metti maceindicator-1.0.0+26.3.jar e Fabric API 26.3.
+   Rimuovi dalla cartella mods il jar della 26.2.
+
+Serve Java 25 e Fabric Loader 0.20.1 o superiore.

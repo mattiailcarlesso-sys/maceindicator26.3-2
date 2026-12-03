@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "maceindicator",
+	"version": "${version}",
+	"name": "Mace Indicator",
+	"description": "Linea 3D rossa/verde con la Mace in mano: rossa fuori portata, verde a portata. Tasto K per attivare/disattivare. Solo client.",
+	"authors": [
+		"Me"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/maceindicator/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"it.maceindicator.MaceIndicatorClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
